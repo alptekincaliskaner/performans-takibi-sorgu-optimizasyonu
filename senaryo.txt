@@ -1,0 +1,5 @@
+Senaryo 4: Performans Takibi ve Sorgu Optimizasyonu
+• • SQL Profiler veya Extended Events ile yavaş sorguları tespit edin.
+• • Execution Plan’ı analiz edin.
+• • INDEX, STATISTICS, WITH (NOLOCK) gibi teknikleri kullanarak sorguları iyileştirin.
+• • Öncesi-sonrası testlerini yaparak performans farkını ölçün
